@@ -185,18 +185,3 @@ wss://your-broker-host:8884/mqtt
 3. Start the web app from `tracking_web` using `pnpm dev`.
 4. Open the dashboard in the browser.
 5. Connect the dashboard to the broker using the WebSocket endpoint and topic.
-
-## Current Limitations
-
-- Secrets are still manually managed in local files (`Tracking_esp/include/secrets.h`) and `.env`
-- Firmware TLS verification is disabled
-- The dashboard only shows the latest location, not route history
-- There is no persistence layer for historical telemetry
-
-## Suggested Improvements
-
-- Move Wi-Fi and MQTT credentials into untracked environment or build-time config
-- Add broker certificate validation on the ESP32
-- Store telemetry history and draw the traveled route
-- Add alerting for disconnects or invalid payloads
-- Add deployment instructions for the dashboard
