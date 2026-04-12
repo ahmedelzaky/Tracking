@@ -1,0 +1,35 @@
+:root {
+  --bg: #050b16;
+  --panel: #0b1323;
+  --card-bg: #101a2d;
+  --line: #273552;
+  --text: #ecf4ff;
+  --muted: #a2b7d8;
+  --mono: 'Consolas', 'Courier New', monospace;
+  --sans: 'Trebuchet MS', 'Segoe UI', Tahoma, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--sans);
+  color: var(--text);
+  background:
+    radial-gradient(circle at 15% 10%, rgba(38, 101, 193, 0.25), transparent 40%),
+    radial-gradient(circle at 85% 0%, rgba(24, 160, 147, 0.2), transparent 45%),
+    linear-gradient(140deg, #050b16 0%, #081427 45%, #07192a 100%);
+  min-height: 100svh;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
