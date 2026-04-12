@@ -280,9 +280,52 @@
 }
 
 .map-shell {
+  position: relative;
   border-radius: 20px;
   overflow: hidden;
   border: 1px solid rgba(148, 163, 184, 0.16);
+}
+
+.map-recenter-control {
+  position: absolute;
+  right: 0.9rem;
+  bottom: 1rem;
+  z-index: 500;
+}
+
+.map-recenter-btn {
+  width: 2.8rem;
+  height: 2.8rem;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  border-radius: 0.8rem;
+  background: rgba(15, 23, 42, 0.9);
+  color: #e2e8f0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(2, 6, 23, 0.45);
+  transition: transform 180ms ease, background 180ms ease, border-color 180ms ease;
+}
+
+.map-recenter-btn:hover {
+  transform: translateY(-1px);
+  border-color: rgba(147, 197, 253, 0.55);
+  background: rgba(30, 41, 59, 0.98);
+}
+
+.map-recenter-btn:active {
+  transform: translateY(0);
+}
+
+.map-recenter-btn:focus-visible {
+  outline: 2px solid rgba(59, 130, 246, 0.85);
+  outline-offset: 2px;
+}
+
+.map-recenter-icon {
+  width: 1.2rem;
+  height: 1.2rem;
 }
 
 .map-view {
