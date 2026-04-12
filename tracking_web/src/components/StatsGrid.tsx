@@ -1,4 +1,3 @@
-import type { GpsPayload } from "../types/tracking";
 import {
   Gauge,
   Locate,
@@ -8,6 +7,7 @@ import {
   Waypoints,
 } from "lucide-react";
 import { formatCoordinate, formatMetric } from "../utils/formatters";
+import type { GpsPayload } from "../utils/parsePayload";
 
 type StatsGridProps = {
   gpsData: GpsPayload | null;
