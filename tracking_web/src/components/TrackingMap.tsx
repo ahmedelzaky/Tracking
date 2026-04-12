@@ -2,8 +2,9 @@ import { useEffect, useRef } from "react";
 import { Clock3, LocateFixed, MapPinned } from "lucide-react";
 import { CircleMarker, MapContainer, TileLayer, useMap } from "react-leaflet";
 
-import type { GpsPayload, Point } from "../types/tracking";
+import type { Point } from "../types/tracking";
 import { formatTimestamp } from "../utils/formatters";
+import type { GpsPayload } from "../utils/parsePayload";
 
 const DEFAULT_CENTER: [number, number] = [30.0444, 31.2357];
 const MAP_TRANSITION_DURATION_SECONDS = 1.2;

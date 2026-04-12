@@ -7,8 +7,8 @@ import { HeroSection } from "./components/HeroSection";
 import { SidePanel } from "./components/SidePanel";
 import { StatsGrid } from "./components/StatsGrid";
 import { TrackingMap } from "./components/TrackingMap";
-import type { ConnectionState, GpsPayload } from "./types/tracking";
-import { parsePayload } from "./utils/parsePayload";
+import type { ConnectionState } from "./types/tracking";
+import { parsePayload, type GpsPayload } from "./utils/parsePayload";
 
 const DEFAULT_TOPIC = import.meta.env.VITE_MQTT_TOPIC ?? "gps/data";
 const DEFAULT_URL =

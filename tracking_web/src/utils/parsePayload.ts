@@ -1,4 +1,3 @@
-import type { GpsPayload } from "../types/tracking";
 import { z } from "zod";
 
 const gpsPayloadSchema = z.object({
@@ -10,6 +9,8 @@ const gpsPayloadSchema = z.object({
   satellites: z.number().int().nonnegative().optional(),
   time_utc: z.string().optional(),
 });
+
+export type GpsPayload = z.infer<typeof gpsPayloadSchema>;
 
 export function parsePayload(raw: string): GpsPayload | null {
   try {

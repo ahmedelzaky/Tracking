@@ -14,6 +14,15 @@
   background: linear-gradient(180deg, rgba(15, 24, 43, 0.92), rgba(10, 17, 31, 0.95));
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.22);
   backdrop-filter: blur(14px);
+  transition: border-color 500ms ease, box-shadow 500ms ease, transform 500ms ease;
+}
+
+.hero-card:hover,
+.control-panel:hover,
+.card:hover {
+  border-color: rgba(132, 156, 198, 0.4);
+  box-shadow: 0 28px 68px rgba(0, 0, 0, 0.28);
+  transform: scale(1.01);
 }
 
 .hero-card {
@@ -187,11 +196,6 @@
   transition: border-color 500ms ease, box-shadow 500ms ease;
 }
 
-.card:hover,
-.map-card:hover {
-  border-color: rgba(132, 156, 198, 0.4);
-  box-shadow: 0 28px 68px rgba(0, 0, 0, 0.28);
-}
 
 .card h2,
 .map-card h2 {
