@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "author": "2300080133_yogisri",
+  "editor": "133",
+  "parts": [
+    { "type": "board-esp32-devkit-v1", "id": "esp", "top": -31.52, "left": -43.2, "attrs": {} },
+    { "type": "chip-gps-neo6m", "id": "neo6m", "top": 68.22, "left": 158.4, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp:TX0", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX0", "$serialMonitor:TX", "", [] ],
+    [ "esp:3V3", "neo6m:VCC", "red", [ "v0" ] ],
+    [ "esp:GND.1", "neo6m:GND", "black", [ "h0" ] ],
+    [ "neo6m:TX", "esp:RX2", "purple", [ "h-19.2", "v-28.8", "h-9.6" ] ],
+    [ "esp:TX2", "neo6m:RX", "orange", [ "h37.91", "v28.8" ] ]
+  ],
+  "dependencies": {}
+}
